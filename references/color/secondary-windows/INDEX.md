@@ -5,5 +5,3 @@
 - [Curve window to isolate a car and converting linear circular and polygon windows into bezier curves](curve-windows-and-bezier-conversion.md): Open when looking up Curve window to isolate a car and converting linear circular and polygon windows into bezier curves.
 - [Windows and qualifiers together](windows-and-qualifiers-together.md): Open when looking up Windows and qualifiers together.
 - [A qualified image with highlight on and now with additional power window isolation](qualifier-highlight-and-power-window-isolation.md): Open when looking up A qualified image with highlight on and now with additional power window isolation.
-
-- [Reference Language Selection](../../languages.md)

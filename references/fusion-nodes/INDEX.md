@@ -36,5 +36,3 @@
 - [Modifiers](modifiers/INDEX.md): Open when working with Modifiers controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

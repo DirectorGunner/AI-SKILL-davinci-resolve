@@ -18,5 +18,3 @@
 - [Resolve FX warp](resolve-fx-warp/INDEX.md): Open when working with Resolve FX warp controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

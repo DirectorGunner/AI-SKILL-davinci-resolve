@@ -7,5 +7,3 @@
 - [Recording automation for specific individual tracks and automation preview mode](individual-track-automation-and-preview.md): Open when looking up Recording automation for specific individual tracks and automation preview mode.
 - [Overwriting automation and new automation overwrites the previous levels](automation-overwrite-behavior.md): Open when looking up Overwriting automation and new automation overwrites the previous levels.
 - [Automation copy paste erase and automation mix list](automation-copy-paste-erase-and-automation-mix-list.md): Open when looking up Automation copy paste erase and automation mix list.
-
-- [Reference Language Selection](../../languages.md)

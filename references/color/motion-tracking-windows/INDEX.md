@@ -5,5 +5,3 @@
 - [Tracker options cloud features and intellitrack](tracker-options-cloud-features-and-intellitrack.md): Open when looking up Tracker options cloud features and intellitrack.
 - [Dealing with occlusions when tracking and original clip](dealing-with-occlusions-when-tracking-and-original-clip.md): Open when looking up Dealing with occlusions when tracking and original clip.
 - [Rotoscoping window shapes after tracking and rotoscoping controls](window-rotoscoping-after-tracking.md): Open when looking up Rotoscoping window shapes after tracking and rotoscoping controls.
-
-- [Reference Language Selection](../../languages.md)

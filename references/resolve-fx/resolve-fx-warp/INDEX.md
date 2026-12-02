@@ -4,5 +4,3 @@
 - [Vortex and warper](vortex-and-warper.md): Open when looking up Vortex and warper.
 - [Warper curves](warper-curves.md): Open when looking up Warper curves.
 - [Warper and waviness](warper-and-waviness.md): Open when looking up Warper and waviness.
-
-- [Reference Language Selection](../../languages.md)

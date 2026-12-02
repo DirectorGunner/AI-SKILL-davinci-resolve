@@ -7,5 +7,3 @@
 - [DaVinci control panels setup](davinci-control-panels-setup/INDEX.md): Open when working with DaVinci control panels setup controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

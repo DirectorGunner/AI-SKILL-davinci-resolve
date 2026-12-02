@@ -12,5 +12,3 @@
 - [Importing an fbx scene fbx scene import dialog](importing-an-fbx-scene-fbx-scene-import-dialog.md): Open when looking up Importing an fbx scene fbx scene import dialog.
 - [Fbx exporter and text3d](fbx-exporter-and-text3d.md): Open when looking up Fbx exporter and text3d.
 - [World position pass and point clouds](world-position-pass-and-point-clouds.md): Open when looking up World position pass and point clouds.
-
-- [Reference Language Selection](../../languages.md)

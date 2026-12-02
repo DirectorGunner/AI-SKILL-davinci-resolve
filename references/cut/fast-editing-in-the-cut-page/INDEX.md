@@ -11,5 +11,3 @@
 - [All clips must have a unique camera name and sync clips window](camera-names-and-sync-clips-window.md): Open when looking up All clips must have a unique camera name and sync clips window.
 - [Manually syncing clips in the sync clips window and your newly synced clips](manual-clip-sync.md): Open when looking up Manually syncing clips in the sync clips window and your newly synced clips.
 - [Multicam viewer selection and make the source overwrite edit](multicam-viewer-selection-and-make-the-source-overwrite-edit.md): Open when looking up Multicam viewer selection and make the source overwrite edit.
-
-- [Reference Language Selection](../../languages.md)

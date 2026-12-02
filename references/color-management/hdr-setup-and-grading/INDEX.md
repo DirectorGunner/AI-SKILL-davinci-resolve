@@ -12,5 +12,3 @@
 - [Monitoring and grading to st 2084 for HDR vivid and HDR vivid grading workflow](hdr-vivid-st2084-monitoring-and-grading.md): Open when looking up Monitoring and grading to st 2084 for HDR vivid and HDR vivid grading workflow.
 - [Hybrid log gamma hlg](hybrid-log-gamma-hlg.md): Open when looking up Hybrid log gamma hlg.
 - [Grading hybrid loggamma in DaVinci resolve and ouputting hybrid log gamma](hybrid-log-gamma-grading-and-output.md): Open when looking up Grading hybrid loggamma in DaVinci resolve and ouputting hybrid log gamma.
-
-- [Reference Language Selection](../../languages.md)

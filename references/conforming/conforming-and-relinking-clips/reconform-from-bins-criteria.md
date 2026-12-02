@@ -1,7 +1,7 @@
 # Reconform from bins dialog and selecting criteria to guide the reconform
 
 Version: DaVinci Resolve 20.3 Reference Manual. Context: Conforming and relinking clips.
-[Chapter index](INDEX.md) / [Previous section](example-2-and-example-3.md)
+[Chapter index](INDEX.md) / [Previous section](reel-names-and-relinking-missing-clips.md)
 <a id="source-how-grades-are-linked-to-multiple-timelines"></a> <a id="source-re-editing-media-directly-to-the-timeline"></a> <a id="source-resolving-clip-conflicts"></a> <a id="source-selecting-criteria-to-guide-the-reconform"></a> <a id="source-selecting-criteria-to-guide-the-reconform-1"></a> <a id="source-the-reconform-from-bins-dialog"></a> <a id="source-the-reconform-from-media-storage-dialog"></a> <a id="source-understanding-fixing-and-using-reel-conflicts"></a> <a id="source-using-clip-conflicts-as-a-conform-tool"></a> <a id="source-using-reconform-from-media-storage"></a>
 
 ### The Reconform from Bins dialog

@@ -8,5 +8,3 @@
 - [Sky replacement artificial sky](sky-replacement-artificial-sky.md): Open when looking up Sky replacement artificial sky.
 - [Sky replacement and stylize and tilt shift blur](sky-replacement-and-stylize-and-tilt-shift-blur.md): Open when looking up Sky replacement and stylize and tilt shift blur.
 - [Tilt shift blur and watercolor](tilt-shift-blur-and-watercolor.md): Open when looking up Tilt shift blur and watercolor.
-
-- [Reference Language Selection](../../languages.md)

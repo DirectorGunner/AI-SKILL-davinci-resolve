@@ -8,5 +8,3 @@
 - [Soft glow and unsharp mask](soft-glow-and-unsharp-mask.md): Open when looking up Soft glow and unsharp mask.
 - [Vari blur and vector motion blur and common controls](vari-blur-and-vector-motion-blur-and-common-controls.md): Open when looking up Vari blur and vector motion blur and common controls.
 - [Common controls common blur settings](common-controls-common-blur-settings.md): Open when looking up Common controls common blur settings.
-
-- [Reference Language Selection](../../languages.md)

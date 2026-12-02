@@ -6,5 +6,3 @@
 - [6 mono channel media pool clip and audio channel source menu](6-mono-channel-media-pool-clip-and-audio-channel-source-menu.md): Open when looking up 6 mono channel media pool clip and audio channel source menu.
 - [Paste and remove attributes](paste-and-remove-attributes.md): Open when looking up Paste and remove attributes.
 - [Setting clip volume in the timeline and adjusting volume](setting-clip-volume-in-the-timeline-and-adjusting-volume.md): Open when looking up Setting clip volume in the timeline and adjusting volume.
-
-- [Reference Language Selection](../../languages.md)

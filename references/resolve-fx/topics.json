@@ -14,6 +14,5 @@
   {"topic": "Resolve FX temporal", "file": "references/resolve-fx/resolve-fx-temporal/INDEX.md", "summary": "Open when working with Resolve FX temporal controls, procedures, or conditions.", "keywords": []},
   {"topic": "Resolve FX texture", "file": "references/resolve-fx/resolve-fx-texture/INDEX.md", "summary": "Open when working with Resolve FX texture controls, procedures, or conditions.", "keywords": []},
   {"topic": "Resolve FX transform", "file": "references/resolve-fx/resolve-fx-transform/INDEX.md", "summary": "Open when working with Resolve FX transform controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Resolve FX warp", "file": "references/resolve-fx/resolve-fx-warp/INDEX.md", "summary": "Open when working with Resolve FX warp controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "Resolve FX warp", "file": "references/resolve-fx/resolve-fx-warp/INDEX.md", "summary": "Open when working with Resolve FX warp controls, procedures, or conditions.", "keywords": []}
 ]}

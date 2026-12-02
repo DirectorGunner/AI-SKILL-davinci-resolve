@@ -7,5 +7,3 @@
 - [Mediaout node and saver node](mediaout-node-and-saver-node.md): Open when looking up Mediaout node and saver node.
 - [Saver node saver export tab](saver-node-saver-export-tab.md): Open when looking up Saver node saver export tab.
 - [Saver node and common controls](saver-node-and-common-controls.md): Open when looking up Saver node and common controls.
-
-- [Reference Language Selection](../../languages.md)

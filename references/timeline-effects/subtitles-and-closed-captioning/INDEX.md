@@ -6,5 +6,3 @@
 - [Subtitle regions](subtitle-regions.md): Open when looking up Subtitle regions.
 - [Caption language and country codes](caption-language-and-country-codes.md): Open when looking up Caption language and country codes.
 - [Exporting burning or embedding subtitles during delivery overview](subtitle-export-burn-in-and-embedding.md): Open when looking up Exporting burning or embedding subtitles during delivery overview.
-
-- [Reference Language Selection](../../languages.md)

@@ -11,5 +11,3 @@
 - [Sstar basic node setup](sstar-basic-node-setup.md): Open when looking up Sstar basic node setup.
 - [Sstar and stext and stransform](sstar-and-stext-and-stransform.md): Open when looking up Sstar and stext and stransform.
 - [Stransform controls](stransform-controls.md): Open when looking up Stransform controls.
-
-- [Reference Language Selection](../../languages.md)

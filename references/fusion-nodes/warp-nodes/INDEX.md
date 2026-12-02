@@ -6,5 +6,3 @@
 - [Grid warp and lens distort and perspective positioner](grid-warp-and-lens-distort-and-perspective-positioner.md): Open when looking up Grid warp and lens distort and perspective positioner.
 - [Perspective positioner and vector distortion and vortex](perspective-positioner-and-vector-distortion-and-vortex.md): Open when looking up Perspective positioner and vector distortion and vortex.
 - [Vortex and common controls](vortex-and-common-controls.md): Open when looking up Vortex and common controls.
-
-- [Reference Language Selection](../../languages.md)

@@ -5,5 +5,3 @@
 - [Previewing and restoring node trees and caching specific nodes to improve performance](node-tree-preview-restore-and-cache.md): Open when looking up Previewing and restoring node trees and caching specific nodes to improve performance.
 - [Extracting a node and inserting a node](extracting-a-node-and-inserting-a-node.md): Open when looking up Extracting a node and inserting a node.
 - [Copying node stack layers and post group node stack layer](copying-node-stack-layers-and-post-group-node-stack-layer.md): Open when looking up Copying node stack layers and post group node stack layer.
-
-- [Reference Language Selection](../../languages.md)

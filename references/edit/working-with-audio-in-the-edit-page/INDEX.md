@@ -12,5 +12,3 @@
 - [Audio filters in the effects library and custom audio filter interface for izotope rx4](audio-filters-and-izotope-rx4-interface.md): Open when looking up Audio filters in the effects library and custom audio filter interface for izotope rx4.
 - [Creating your own voice models](creating-your-own-voice-models.md): Open when looking up Creating your own voice models.
 - [Music editor preparing the voice model assets](music-editor-preparing-the-voice-model-assets.md): Open when looking up Music editor preparing the voice model assets.
-
-- [Reference Language Selection](../../languages.md)

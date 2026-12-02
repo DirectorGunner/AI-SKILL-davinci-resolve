@@ -6,5 +6,3 @@
 - [Bus assign window and setting signal paths](bus-assign-window-and-setting-signal-paths.md): Open when looking up Bus assign window and setting signal paths.
 - [Legacy fixed bus patching and a channel strips input menu](legacy-fixed-bus-patching-and-a-channel-strips-input-menu.md): Open when looking up Legacy fixed bus patching and a channel strips input menu.
 - [Input menu with legacy fixed bussing and Fairlight presets library](legacy-bus-inputs-and-fairlight-presets.md): Open when looking up Input menu with legacy fixed bussing and Fairlight presets library.
-
-- [Reference Language Selection](../../languages.md)

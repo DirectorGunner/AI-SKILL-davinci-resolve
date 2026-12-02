@@ -28,5 +28,3 @@
 - [The motion effects and blur palettes](the-motion-effects-and-blur-palettes/INDEX.md): Open when working with The motion effects and blur palettes controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

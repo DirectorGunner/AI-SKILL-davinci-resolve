@@ -6,5 +6,3 @@
 - [Channel processing and solo labels](channel-processing-and-solo-labels.md): Open when looking up Channel processing and solo labels.
 - [Sub bus and talkback labels](sub-bus-and-talkback-labels.md): Open when looking up Sub bus and talkback labels.
 - [Aux bus and monitoring labels](aux-bus-and-monitoring-labels.md): Open when looking up Aux bus and monitoring labels.
-
-- [Reference Language Selection](../../languages.md)

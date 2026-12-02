@@ -23,5 +23,3 @@ Built to reproduce the traits of motion picture film, these plugins serve aesthe
 - Open when configuring Film Damage: [Film Damage](film-damage.md).
 - Open when configuring Flicker Addition: [Flicker Addition](flicker-addition.md).
 - Open when configuring Camera Shake: [Camera Shake](camera-shake.md).
-
-[Reference Language Selection](../../languages.md)

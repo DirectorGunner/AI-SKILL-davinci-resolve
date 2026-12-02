@@ -1,4 +1,4 @@
-# Example 2 and example 3
+# Reel name examples and relinking missing clips
 
 Version: DaVinci Resolve 20.3 Reference Manual. Context: Conforming and relinking clips.
 [Chapter index](INDEX.md) / [Previous section](media-pool-metadata-and-reel-names.md) / [Next section](reconform-from-bins-criteria.md)

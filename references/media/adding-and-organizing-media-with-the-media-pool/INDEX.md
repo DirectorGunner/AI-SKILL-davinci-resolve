@@ -10,5 +10,3 @@
 - [Custom sort of clip thumbnails in the media pool and columns in list view](media-pool-thumbnail-sorting-and-list-columns.md): Open when looking up Custom sort of clip thumbnails in the media pool and columns in list view.
 - [Finding clips and or timelines within the media pool and finding synced audio](media-pool-clip-timeline-and-synced-audio-search.md): Open when looking up Finding clips and or timelines within the media pool and finding synced audio.
 - [Relink selected clips and change source folder](relink-selected-clips-and-change-source-folder.md): Open when looking up Relink selected clips and change source folder.
-
-- [Reference Language Selection](../../languages.md)

@@ -30,5 +30,3 @@
 - [Weld 3D and common controls](weld-3d-and-common-controls.md): Open when looking up Weld 3D and common controls.
 - [Common controls common materials tab](common-controls-common-materials-tab.md): Open when looking up Common controls common materials tab.
 - [Common controls settings tab](common-controls-settings-tab.md): Open when looking up Common controls settings tab.
-
-- [Reference Language Selection](../../languages.md)

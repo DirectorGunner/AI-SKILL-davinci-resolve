@@ -9,5 +9,3 @@
 - [Copying clip settings using display node graph rippling adjustments among multiple clips](display-node-graph-and-multiclip-ripple.md): Open when looking up Copying clip settings using display node graph rippling adjustments among multiple clips.
 - [Copying clip settings using display node graph copying shared nodes](display-node-graph-and-shared-node-copying.md): Open when looking up Copying clip settings using display node graph copying shared nodes.
 - [Group grading versions and grade export](group-grading-versions-and-grade-export.md): Open when looking up Group grading versions and grade export.
-
-- [Reference Language Selection](../../languages.md)

@@ -9,5 +9,3 @@
 - [Node editor and color page timeline](node-editor-and-color-page-timeline.md): Open when looking up Node editor and color page timeline.
 - [Toolbar and buttons in the Fairlight page toolbar](toolbar-and-buttons-in-the-fairlight-page-toolbar.md): Open when looking up Toolbar and buttons in the Fairlight page toolbar.
 - [Deliver page viewer and render queue displays all jobs](deliver-page-viewer-and-render-queue-displays-all-jobs.md): Open when looking up Deliver page viewer and render queue displays all jobs.
-
-- [Reference Language Selection](../../languages.md)

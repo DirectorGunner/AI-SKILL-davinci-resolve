@@ -11,5 +11,3 @@
 - [Remote grading and remote monitor](remote-grading-and-remote-monitor/INDEX.md): Open when working with Remote grading and remote monitor controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

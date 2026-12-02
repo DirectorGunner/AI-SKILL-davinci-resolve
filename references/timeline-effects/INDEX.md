@@ -10,5 +10,3 @@
 - [VFX connect](vfx-connect/INDEX.md): Open when working with VFX connect controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

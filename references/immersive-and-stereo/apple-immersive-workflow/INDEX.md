@@ -11,5 +11,3 @@
 - [Spatial filter and asaf scene spatial filter](spatial-filter-and-asaf-scene-spatial-filter.md): Open when looking up Spatial filter and asaf scene spatial filter.
 - [Head tracker preferences and head tracking video viewer overlay](head-tracker-preferences-and-viewer-overlay.md): Open when looking up Head tracker preferences and head tracking video viewer overlay.
 - [Bypassing transitions and bypass transition settings](bypassing-transitions-and-bypass-transition-settings.md): Open when looking up Bypassing transitions and bypass transition settings.
-
-- [Reference Language Selection](../../languages.md)

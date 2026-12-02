@@ -7,5 +7,3 @@
 - [Face location and tracking and age shift](face-location-and-tracking-and-age-shift.md): Open when looking up Face location and tracking and age shift.
 - [Eyes and nose](eyes-and-nose.md): Open when looking up Eyes and nose.
 - [Remove motion blur dialog overview](remove-motion-blur-dialog-overview.md): Open when looking up Remove motion blur dialog overview.
-
-- [Reference Language Selection](../../languages.md)

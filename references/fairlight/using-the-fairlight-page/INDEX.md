@@ -15,5 +15,3 @@
 - [Switch group manager and dropdown in the sw group column](switch-group-manager-and-dropdown-in-the-sw-group-column.md): Open when looking up Switch group manager and dropdown in the sw group column.
 - [Timecode and Fairlight synchronization settings](timecode-and-fairlight-synchronization-settings.md): Open when looking up Timecode and Fairlight synchronization settings.
 - [Fairlight configuration presets and undo and redo in DaVinci resolve](fairlight-presets-and-undo-redo.md): Open when looking up Fairlight configuration presets and undo and redo in DaVinci resolve.
-
-- [Reference Language Selection](../../languages.md)

@@ -8,5 +8,3 @@
 - [Ward controls](ward-controls.md): Open when looking up Ward controls.
 - [Ward specular](ward-specular.md): Open when looking up Ward specular.
 - [Ward and common controls](ward-and-common-controls.md): Open when looking up Ward and common controls.
-
-- [Reference Language Selection](../../languages.md)

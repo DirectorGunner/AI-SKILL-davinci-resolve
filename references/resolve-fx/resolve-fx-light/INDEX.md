@@ -7,5 +7,3 @@
 - [Lens flare element types](lens-flare-element-types.md): Open when looking up Lens flare element types.
 - [Lens reflections and light rays](lens-reflections-and-light-rays.md): Open when looking up Lens reflections and light rays.
 - [Light rays position](light-rays-position.md): Open when looking up Light rays position.
-
-- [Reference Language Selection](../../languages.md)

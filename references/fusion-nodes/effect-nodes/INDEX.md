@@ -10,5 +10,3 @@
 - [Trails accumulation and blending controls](trails-accumulation-and-blending-controls.md): Open when looking up Trails accumulation and blending controls.
 - [Trails and tv](trails-and-tv.md): Open when looking up Trails and tv.
 - [Tv and common controls](tv-and-common-controls.md): Open when looking up Tv and common controls.
-
-- [Reference Language Selection](../../languages.md)

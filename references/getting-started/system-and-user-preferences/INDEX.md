@@ -10,5 +10,3 @@
 - [General settings and automation](general-settings-and-automation.md): Open when looking up General settings and automation.
 - [Keyboard customization window and choosing keyboard shortcut emulation presets](keyboard-customization-and-emulation-presets.md): Open when looking up Keyboard customization window and choosing keyboard shortcut emulation presets.
 - [Remapping a command to one or more keys and DaVinci resolve extras download manager](command-key-remapping-and-extras-manager.md): Open when looking up Remapping a command to one or more keys and DaVinci resolve extras download manager.
-
-- [Reference Language Selection](../../languages.md)

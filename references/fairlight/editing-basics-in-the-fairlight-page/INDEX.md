@@ -14,5 +14,3 @@
 - [Exporting audio clips to external files](exporting-audio-clips-to-external-files.md): Open when looking up Exporting audio clips to external files.
 - [Sample editing and waveform zero crossing indicator](sample-editing-and-waveform-zero-crossing-indicator.md): Open when looking up Sample editing and waveform zero crossing indicator.
 - [Voice model progress overview](voice-model-progress-overview.md): Open when looking up Voice model progress overview.
-
-- [Reference Language Selection](../../languages.md)

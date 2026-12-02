@@ -1,7 +1,7 @@
 # Lens correction and retime and scaling
 
 Version: DaVinci Resolve 20.3 Reference Manual. Context: Using the inspector in the media page.
-[Chapter index](INDEX.md) / [Previous section](the-inspector-and-adjusting-media-pool-clips-in-the-inspector.md) / [Next section](bands-1-and-6-and-bands-2-through-5.md)
+[Chapter index](INDEX.md) / [Previous section](the-inspector-and-adjusting-media-pool-clips-in-the-inspector.md) / [Next section](bands-1-and-6-and-bands-2-through-five.md)
 <a id="source-audio"></a> <a id="source-clip-eq-graph"></a> <a id="source-clip-eq-in-the-audio-inspector"></a> <a id="source-equalizer"></a> <a id="source-lens-correction"></a> <a id="source-master-eq-controls"></a> <a id="source-retime-and-scaling"></a> <a id="source-super-scale"></a> <a id="source-the-audio-inspector-parameters"></a> <a id="source-the-clip-eq-graph-with-user-draggable-handles"></a> <a id="source-the-super-scale-parameters"></a>
 
 ### Lens Correction

@@ -13,5 +13,3 @@
 - [Media management](media-management/INDEX.md): Open when working with Media management controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

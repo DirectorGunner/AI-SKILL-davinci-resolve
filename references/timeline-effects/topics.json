@@ -6,6 +6,5 @@
   {"topic": "Speed effects", "file": "references/timeline-effects/speed-effects/INDEX.md", "summary": "Open when working with Speed effects controls, procedures, or conditions.", "keywords": []},
   {"topic": "Subtitles and closed captioning", "file": "references/timeline-effects/subtitles-and-closed-captioning/INDEX.md", "summary": "Open when working with Subtitles and closed captioning controls, procedures, or conditions.", "keywords": []},
   {"topic": "Keyframing effects", "file": "references/timeline-effects/keyframing-effects/INDEX.md", "summary": "Open when working with Keyframing effects controls, procedures, or conditions.", "keywords": []},
-  {"topic": "VFX connect", "file": "references/timeline-effects/vfx-connect/INDEX.md", "summary": "Open when working with VFX connect controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "VFX connect", "file": "references/timeline-effects/vfx-connect/INDEX.md", "summary": "Open when working with VFX connect controls, procedures, or conditions.", "keywords": []}
 ]}

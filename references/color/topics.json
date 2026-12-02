@@ -24,6 +24,5 @@
   {"topic": "Copying and importing grades using colortrace", "file": "references/color/copying-and-importing-grades-using-colortrace/INDEX.md", "summary": "Open when working with Copying and importing grades using colortrace controls, procedures, or conditions.", "keywords": []},
   {"topic": "Using luts", "file": "references/color/using-luts/INDEX.md", "summary": "Open when working with Using luts controls, procedures, or conditions.", "keywords": []},
   {"topic": "Sizing and image stabilization", "file": "references/color/sizing-and-image-stabilization/INDEX.md", "summary": "Open when working with Sizing and image stabilization controls, procedures, or conditions.", "keywords": []},
-  {"topic": "The motion effects and blur palettes", "file": "references/color/the-motion-effects-and-blur-palettes/INDEX.md", "summary": "Open when working with The motion effects and blur palettes controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "The motion effects and blur palettes", "file": "references/color/the-motion-effects-and-blur-palettes/INDEX.md", "summary": "Open when working with The motion effects and blur palettes controls, procedures, or conditions.", "keywords": []}
 ]}

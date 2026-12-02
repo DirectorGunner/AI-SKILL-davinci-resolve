@@ -6,5 +6,3 @@
 - [Resolve FX and resolve FX video collage updated](resolve-fx-and-resolve-fx-video-collage-updated.md): Open when looking up Resolve FX and resolve FX video collage updated.
 - [Resolve FX and immersive](resolve-fx-and-immersive.md): Open when looking up Resolve FX and immersive.
 - [Vr 180 360 delivery preset and immersive](vr-180-360-delivery-preset-and-immersive.md): Open when looking up Vr 180 360 delivery preset and immersive.
-
-- [Reference Language Selection](../../languages.md)

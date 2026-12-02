@@ -9,5 +9,3 @@
 - [Exporting timelines to other applications](exporting-timelines-to-other-applications/INDEX.md): Open when working with Exporting timelines to other applications controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

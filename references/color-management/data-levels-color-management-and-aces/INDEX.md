@@ -10,5 +10,3 @@
 - [Output drt tone mapping and use inverse drt for SDR to HDR conversion](output-drt-tone-mapping-and-inverse-drt.md): Open when looking up Output drt tone mapping and use inverse drt for SDR to HDR conversion.
 - [Graphics white level and display HDR on viewers if available](graphics-white-level-and-display-hdr-on-viewers-if-available.md): Open when looking up Graphics white level and display HDR on viewers if available.
 - [ACES amf 2 0 and amf files](aces-amf-2-0-and-amf-files.md): Open when looking up ACES amf 2 0 and amf files.
-
-- [Reference Language Selection](../../languages.md)

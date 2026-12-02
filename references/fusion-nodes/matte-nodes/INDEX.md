@@ -21,5 +21,3 @@
 - [Ultra keyer inputs](ultra-keyer-inputs.md): Open when looking up Ultra keyer inputs.
 - [Ultra keyer and common controls](ultra-keyer-and-common-controls.md): Open when looking up Ultra keyer and common controls.
 - [Common controls controls](common-controls-controls.md): Open when looking up Common controls controls.
-
-- [Reference Language Selection](../../languages.md)

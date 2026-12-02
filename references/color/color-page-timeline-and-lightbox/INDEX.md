@@ -6,5 +6,3 @@
 - [Preset timeline filters overview](preset-timeline-filters-overview.md): Open when looking up Preset timeline filters overview.
 - [Creating and using smart filters](creating-and-using-smart-filters.md): Open when looking up Creating and using smart filters.
 - [Create smart filter dialog and submenus available for modifying smart filters](smart-filter-creation-and-modification.md): Open when looking up Create smart filter dialog and submenus available for modifying smart filters.
-
-- [Reference Language Selection](../../languages.md)

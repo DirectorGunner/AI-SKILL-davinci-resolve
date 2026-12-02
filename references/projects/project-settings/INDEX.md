@@ -10,5 +10,3 @@
 - [General audio sample rate](general-audio-sample-rate.md): Open when looking up General audio sample rate.
 - [Use fixed bus mapping and use 32 bit float recording](use-fixed-bus-mapping-and-use-32-bit-float-recording.md): Open when looking up Use fixed bus mapping and use 32 bit float recording.
 - [Apple immersive processing overview](apple-immersive-processing-overview.md): Open when looking up Apple immersive processing overview.
-
-- [Reference Language Selection](../../languages.md)

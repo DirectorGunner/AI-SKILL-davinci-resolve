@@ -15,5 +15,3 @@
 - [Working with audio in the edit page](working-with-audio-in-the-edit-page/INDEX.md): Open when working with Working with audio in the edit page controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

@@ -9,5 +9,3 @@
 - [Watch folders](watch-folders.md): Open when looking up Watch folders.
 - [Setting the proxy format and processing pane of the blackmagic proxy generator](proxy-generator-format-and-processing.md): Open when looking up Setting the proxy format and processing pane of the blackmagic proxy generator.
 - [Archive setting options for exporting only proxy media and working remotely using proxy media](proxy-only-archives-and-remote-work.md): Open when looking up Archive setting options for exporting only proxy media and working remotely using proxy media.
-
-- [Reference Language Selection](../../languages.md)

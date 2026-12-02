@@ -6,5 +6,3 @@
 - [Simplified illustration of ansel adams zone system and zone based color adjustments](ansel-adams-zones-and-color-adjustments.md): Open when looking up Simplified illustration of ansel adams zone system and zone based color adjustments.
 - [Zone controls and customizing zones using the zone panel](zone-controls-and-customizing-zones-using-the-zone-panel.md): Open when looking up Zone controls and customizing zones using the zone panel.
 - [Resetting color and zone adjustments](resetting-color-and-zone-adjustments.md): Open when looking up Resetting color and zone adjustments.
-
-- [Reference Language Selection](../../languages.md)

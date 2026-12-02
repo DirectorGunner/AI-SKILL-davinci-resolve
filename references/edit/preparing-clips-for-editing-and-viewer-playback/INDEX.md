@@ -8,5 +8,3 @@
 - [Option to stop and go to last position and enabling and disabling audio scrubbing](playback-return-position-and-audio-scrubbing.md): Open when looking up Option to stop and go to last position and enabling and disabling audio scrubbing.
 - [Gang viewers playhead ganging and adding markers](gang-viewers-playhead-ganging-and-adding-markers.md): Open when looking up Gang viewers playhead ganging and adding markers.
 - [Clip edit points are saved and turning in and out points into markers with duration and back again](edit-point-storage-and-duration-markers.md): Open when looking up Clip edit points are saved and turning in and out points into markers with duration and back again.
-
-- [Reference Language Selection](../../languages.md)

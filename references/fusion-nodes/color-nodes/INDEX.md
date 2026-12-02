@@ -20,5 +20,3 @@
 - [Set canvas color and white balance](set-canvas-color-and-white-balance.md): Open when looking up Set canvas color and white balance.
 - [White balance inputs](white-balance-inputs.md): Open when looking up White balance inputs.
 - [White balance and common controls](white-balance-and-common-controls.md): Open when looking up White balance and common controls.
-
-- [Reference Language Selection](../../languages.md)

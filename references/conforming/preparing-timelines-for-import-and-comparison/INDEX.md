@@ -6,5 +6,3 @@
 - [About supported composite modes and fcp 7 x xml](about-supported-composite-modes-and-fcp-7-x-xml.md): Open when looking up About supported composite modes and fcp 7 x xml.
 - [Assigning a clip or timeline for offline comparison](assigning-a-clip-or-timeline-for-offline-comparison.md): Open when looking up Assigning a clip or timeline for offline comparison.
 - [Offline reference timeline comparison](offline-reference-timeline-comparison.md): Open when looking up Offline reference timeline comparison.
-
-- [Reference Language Selection](../../languages.md)

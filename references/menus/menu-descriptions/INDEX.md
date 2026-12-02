@@ -14,5 +14,3 @@
 - [Fairlight overview](fairlight-overview.md): Open when looking up Fairlight overview.
 - [Workspace overview](workspace-overview.md): Open when looking up Workspace overview.
 - [Help overview](help-overview.md): Open when looking up Help overview.
-
-- [Reference Language Selection](../../languages.md)

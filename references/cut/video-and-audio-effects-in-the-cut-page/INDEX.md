@@ -8,5 +8,3 @@
 - [Voice dialogue and music processing](voice-dialogue-and-music-processing.md): Open when looking up Voice dialogue and music processing.
 - [Dialogue separator track FX and ducker track FX](dialogue-separator-track-fx-and-ducker-track-fx.md): Open when looking up Dialogue separator track FX and ducker track FX.
 - [Audio assistant voice convert](audio-assistant-voice-convert.md): Open when looking up Audio assistant voice convert.
-
-- [Reference Language Selection](../../languages.md)

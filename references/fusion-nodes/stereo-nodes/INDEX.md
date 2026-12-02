@@ -8,5 +8,3 @@
 - [Splitter and stereo align](splitter-and-stereo-align.md): Open when looking up Splitter and stereo align.
 - [Stereo align and z to disparity](stereo-align-and-z-to-disparity.md): Open when looking up Stereo align and z to disparity.
 - [Z to disparity and common controls](z-to-disparity-and-common-controls.md): Open when looking up Z to disparity and common controls.
-
-- [Reference Language Selection](../../languages.md)

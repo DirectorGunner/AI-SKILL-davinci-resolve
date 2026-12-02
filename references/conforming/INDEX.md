@@ -7,5 +7,3 @@
 - [Conforming edl files](conforming-edl-files/INDEX.md): Open when working with Conforming edl files controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

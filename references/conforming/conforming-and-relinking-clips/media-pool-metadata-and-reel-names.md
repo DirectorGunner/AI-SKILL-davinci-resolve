@@ -1,7 +1,7 @@
 # Defining clip metadata when adding media to the media pool and how reel names are identified
 
 Version: DaVinci Resolve 20.3 Reference Manual. Context: Conforming and relinking clips.
-[Chapter index](INDEX.md) / [Previous section](xml-aaf-conforming-and-extension-matching.md) / [Next section](example-2-and-example-3.md)
+[Chapter index](INDEX.md) / [Previous section](xml-aaf-conforming-and-extension-matching.md) / [Next section](reel-names-and-relinking-missing-clips.md)
 <a id="source-automatically-defining-reel-names"></a> <a id="source-defining-clip-metadata-when-adding-media-to-the-media-pool"></a> <a id="source-example-1"></a> <a id="source-examples-of-reel-name-extraction-patterns"></a> <a id="source-extraction-pattern-operators"></a> <a id="source-how-reel-names-are-identified"></a> <a id="source-using-the-pattern-field"></a>
 
 ### Defining Clip Metadata When Adding Media to the Media Pool

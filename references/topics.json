@@ -18,6 +18,5 @@
   {"topic": "Immersive and stereo video", "file": "references/immersive-and-stereo/INDEX.md", "summary": "Open when preparing Apple Immersive or stereoscopic video.", "keywords": []},
   {"topic": "Integration and live grading", "file": "references/integration/INDEX.md", "summary": "Open when writing DCTL transforms, integrating tools, controlling transport, or grading live.", "keywords": []},
   {"topic": "Menu reference", "file": "references/menus/INDEX.md", "summary": "Open when finding a documented menu command.", "keywords": []},
-  {"topic": "Resolve 21 new features", "file": "references/resolve-21/INDEX.md", "summary": "Open when checking features from the separate Resolve 21 guide, including the Photo page.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "Resolve 21 new features", "file": "references/resolve-21/INDEX.md", "summary": "Open when checking features from the separate Resolve 21 guide, including the Photo page.", "keywords": []}
 ]}

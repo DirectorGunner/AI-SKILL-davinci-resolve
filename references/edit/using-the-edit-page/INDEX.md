@@ -10,5 +10,3 @@
 - [Inspector opened and showing a clips parameters and timeline](inspector-opened-and-showing-a-clips-parameters-and-timeline.md): Open when looking up Inspector opened and showing a clips parameters and timeline.
 - [Toolbar selecting the timeline view options](toolbar-selecting-the-timeline-view-options.md): Open when looking up Toolbar selecting the timeline view options.
 - [Toolbar audio monitoring controls and monitoring controls in the edit page](edit-page-audio-monitoring.md): Open when looking up Toolbar audio monitoring controls and monitoring controls in the edit page.
-
-- [Reference Language Selection](../../languages.md)

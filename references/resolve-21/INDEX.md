@@ -10,5 +10,3 @@
 - [General improvements](general-improvements/INDEX.md): Open when working with General improvements controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

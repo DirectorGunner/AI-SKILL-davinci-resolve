@@ -5,5 +5,3 @@
 - [Virtual sliders and editing of number field values using arrow keys](virtual-sliders-and-numeric-keyboard-editing.md): Open when looking up Virtual sliders and editing of number field values using arrow keys.
 - [Scroll and middle mouse button](scroll-and-middle-mouse-button.md): Open when looking up Scroll and middle mouse button.
 - [Standard mouse mac magic mouse trackpad and tablet and pen](standard-mouse-mac-magic-mouse-trackpad-and-tablet-and-pen.md): Open when looking up Standard mouse mac magic mouse trackpad and tablet and pen.
-
-- [Reference Language Selection](../../languages.md)

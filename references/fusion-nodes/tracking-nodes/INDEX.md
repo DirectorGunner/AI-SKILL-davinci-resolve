@@ -15,5 +15,3 @@
 - [Tracker operation tab](tracker-operation-tab.md): Open when looking up Tracker operation tab.
 - [Tracker layering merge and position controls](tracker-layering-merge-and-position-controls.md): Open when looking up Tracker layering merge and position controls.
 - [Tracker and common controls](tracker-and-common-controls.md): Open when looking up Tracker and common controls.
-
-- [Reference Language Selection](../../languages.md)

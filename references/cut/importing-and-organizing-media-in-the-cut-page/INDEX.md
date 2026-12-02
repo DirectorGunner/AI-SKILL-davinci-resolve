@@ -8,5 +8,3 @@
 - [Relinking media](relinking-media.md): Open when looking up Relinking media.
 - [Relink media and relink selected clips](relink-media-and-relink-selected-clips.md): Open when looking up Relink media and relink selected clips.
 - [Voiceover settings and script settings](voiceover-settings-and-script-settings.md): Open when looking up Voiceover settings and script settings.
-
-- [Reference Language Selection](../../languages.md)

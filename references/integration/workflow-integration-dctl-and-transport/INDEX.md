@@ -7,5 +7,3 @@
 - [DCTL gain and matrix examples](dctl-gain-and-matrix-examples.md): Open when looking up DCTL gain and matrix examples.
 - [DCTL spatial mirror example](dctl-spatial-mirror-example.md): Open when looking up DCTL spatial mirror example.
 - [TCP transport wire format and commands](tcp-transport-wire-format-and-commands.md): Open when looking up TCP transport wire format and commands.
-
-- [Reference Language Selection](../../languages.md)

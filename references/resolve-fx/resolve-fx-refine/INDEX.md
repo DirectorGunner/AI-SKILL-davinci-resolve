@@ -8,5 +8,3 @@
 - [Face refinement side lighting](face-refinement-side-lighting.md): Open when looking up Face refinement side lighting.
 - [Face refinement and relight](face-refinement-and-relight.md): Open when looking up Face refinement and relight.
 - [Relight relight settings](relight-relight-settings.md): Open when looking up Relight relight settings.
-
-- [Reference Language Selection](../../languages.md)

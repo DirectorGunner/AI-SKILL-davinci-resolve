@@ -12,6 +12,5 @@
   {"topic": "Fairlight FX", "file": "references/fairlight/fairlight-fx/INDEX.md", "summary": "Open when working with Fairlight FX controls, procedures, or conditions.", "keywords": []},
   {"topic": "Audio meters and audio monitoring", "file": "references/fairlight/audio-meters-and-audio-monitoring/INDEX.md", "summary": "Open when working with Audio meters and audio monitoring controls, procedures, or conditions.", "keywords": []},
   {"topic": "Signal flow diagrams", "file": "references/fairlight/signal-flow-diagrams/INDEX.md", "summary": "Open when working with Signal flow diagrams controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Immersive audio workflows", "file": "references/fairlight/immersive-audio-workflows/INDEX.md", "summary": "Open when working with Immersive audio workflows controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "Immersive audio workflows", "file": "references/fairlight/immersive-audio-workflows/INDEX.md", "summary": "Open when working with Immersive audio workflows controls, procedures, or conditions.", "keywords": []}
 ]}

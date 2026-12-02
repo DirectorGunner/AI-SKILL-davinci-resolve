@@ -22,5 +22,3 @@
 - [Resolve 21 new features](resolve-21/INDEX.md): Open when checking features from the separate Resolve 21 guide, including the Photo page.
 
 [Topic catalog](topics.json).
-
-- [Reference Language Selection](languages.md)

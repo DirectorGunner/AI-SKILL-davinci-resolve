@@ -15,5 +15,3 @@
 - [Wand mask and common controls](wand-mask-and-common-controls.md): Open when looking up Wand mask and common controls.
 - [Common controls image tab](common-controls-image-tab.md): Open when looking up Common controls image tab.
 - [Common controls settings tab](common-controls-settings-tab.md): Open when looking up Common controls settings tab.
-
-- [Reference Language Selection](../../languages.md)

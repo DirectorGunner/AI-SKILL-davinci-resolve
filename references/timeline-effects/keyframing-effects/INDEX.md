@@ -6,5 +6,3 @@
 - [Curve editor open in the timeline and curve editor](curve-editor-open-in-the-timeline-and-curve-editor.md): Open when looking up Curve editor open in the timeline and curve editor.
 - [Curve editor controls and set a keyboard shortcut to switch between curve and keyframe views](curve-editor-controls-and-view-shortcuts.md): Open when looking up Curve editor controls and set a keyboard shortcut to switch between curve and keyframe views.
 - [Keyframable open FX and resolve FX overview](keyframable-open-fx-and-resolve-fx-overview.md): Open when looking up Keyframable open FX and resolve FX overview.
-
-- [Reference Language Selection](../../languages.md)

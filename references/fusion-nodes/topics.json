@@ -32,6 +32,5 @@
   {"topic": "USD nodes", "file": "references/fusion-nodes/usd-nodes/INDEX.md", "summary": "Open when working with USD nodes controls, procedures, or conditions.", "keywords": []},
   {"topic": "Vr nodes", "file": "references/fusion-nodes/vr-nodes/INDEX.md", "summary": "Open when working with Vr nodes controls, procedures, or conditions.", "keywords": []},
   {"topic": "Warp nodes", "file": "references/fusion-nodes/warp-nodes/INDEX.md", "summary": "Open when working with Warp nodes controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Modifiers", "file": "references/fusion-nodes/modifiers/INDEX.md", "summary": "Open when working with Modifiers controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "Modifiers", "file": "references/fusion-nodes/modifiers/INDEX.md", "summary": "Open when working with Modifiers controls, procedures, or conditions.", "keywords": []}
 ]}

@@ -10,5 +10,3 @@
 - [Gradient extrapolation and gradient extrapolation applied to the spline](spline-gradient-extrapolation.md): Open when looking up Gradient extrapolation and gradient extrapolation applied to the spline.
 - [Ease in out](ease-in-out.md): Open when looking up Ease in out.
 - [Spline easing and file exchange](spline-easing-and-file-exchange.md): Open when looking up Spline easing and file exchange.
-
-- [Reference Language Selection](../../languages.md)

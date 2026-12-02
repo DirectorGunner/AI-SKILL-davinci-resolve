@@ -5,5 +5,3 @@
 - [Compound motion paths using path centers and two motion paths working together](compound-motion-path-centers.md): Open when looking up Compound motion paths using path centers and two motion paths working together.
 - [Recording motion paths](recording-motion-paths.md): Open when looking up Recording motion paths.
 - [Importing and exporting polylines and native format](importing-and-exporting-polylines-and-native-format.md): Open when looking up Importing and exporting polylines and native format.
-
-- [Reference Language Selection](../../languages.md)

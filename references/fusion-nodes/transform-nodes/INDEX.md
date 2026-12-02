@@ -10,5 +10,3 @@
 - [Scale and transform](scale-and-transform.md): Open when looking up Scale and transform.
 - [Transform and common controls](transform-and-common-controls.md): Open when looking up Transform and common controls.
 - [Common controls settings tab](common-controls-settings-tab.md): Open when looking up Common controls settings tab.
-
-- [Reference Language Selection](../../languages.md)

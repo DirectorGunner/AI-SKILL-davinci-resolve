@@ -7,5 +7,3 @@
 - [Eyedropper with color swatch and gradients](eyedropper-with-color-swatch-and-gradients.md): Open when looking up Eyedropper with color swatch and gradients.
 - [Modifiers and animating parameters in the inspector](modifiers-and-animating-parameters-in-the-inspector.md): Open when looking up Modifiers and animating parameters in the inspector.
 - [Directional blurs with usercontrols applied](directional-blurs-with-usercontrols-applied.md): Open when looking up Directional blurs with usercontrols applied.
-
-- [Reference Language Selection](../../languages.md)

@@ -5,5 +5,3 @@
 - [Merge alpha resizing and reference controls](merge-alpha-resizing-and-reference-controls.md): Open when looking up Merge alpha resizing and reference controls.
 - [Merge and multimerge](merge-and-multimerge.md): Open when looking up Merge and multimerge.
 - [Multimerge and common controls](multimerge-and-common-controls.md): Open when looking up Multimerge and common controls.
-
-- [Reference Language Selection](../../languages.md)

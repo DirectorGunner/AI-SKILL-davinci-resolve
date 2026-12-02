@@ -6,5 +6,3 @@
 - [Focus the scanner](focus-the-scanner.md): Open when looking up Focus the scanner.
 - [Reset the timecode and choose a location to save the scanned frames](scanned-frame-timecode-and-save-location.md): Open when looking up Reset the timecode and choose a location to save the scanned frames.
 - [Audio extraction settings and color space and sizing](audio-extraction-settings-and-color-space-and-sizing.md): Open when looking up Audio extraction settings and color space and sizing.
-
-- [Reference Language Selection](../../languages.md)

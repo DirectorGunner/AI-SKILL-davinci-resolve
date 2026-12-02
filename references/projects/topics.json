@@ -7,6 +7,5 @@
   {"topic": "Blackmagic cloud presentations", "file": "references/projects/blackmagic-cloud-presentations/INDEX.md", "summary": "Open when working with Blackmagic cloud presentations controls, procedures, or conditions.", "keywords": []},
   {"topic": "Managing project libraries and project servers", "file": "references/projects/managing-project-libraries-and-project-servers/INDEX.md", "summary": "Open when working with Managing project libraries and project servers controls, procedures, or conditions.", "keywords": []},
   {"topic": "Collaborative workflow", "file": "references/projects/collaborative-workflow/INDEX.md", "summary": "Open when working with Collaborative workflow controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Remote grading and remote monitor", "file": "references/projects/remote-grading-and-remote-monitor/INDEX.md", "summary": "Open when working with Remote grading and remote monitor controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "Remote grading and remote monitor", "file": "references/projects/remote-grading-and-remote-monitor/INDEX.md", "summary": "Open when working with Remote grading and remote monitor controls, procedures, or conditions.", "keywords": []}
 ]}

@@ -11,5 +11,3 @@
 - [Audio panel and file](audio-panel-and-file.md): Open when looking up Audio panel and file.
 - [Additional outputs and how to avoid overwriting clips when rendering output media](additional-render-outputs-and-overwrite-prevention.md): Open when looking up Additional outputs and how to avoid overwriting clips when rendering output media.
 - [A selected job in the render queue and rendering jobs from multiple projects at once](render-queue-jobs-across-projects.md): Open when looking up A selected job in the render queue and rendering jobs from multiple projects at once.
-
-- [Reference Language Selection](../../languages.md)

@@ -8,5 +8,3 @@
 - [Video and audio effects in the cut page](video-and-audio-effects-in-the-cut-page/INDEX.md): Open when working with Video and audio effects in the cut page controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

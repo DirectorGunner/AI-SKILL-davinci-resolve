@@ -12,5 +12,3 @@
 - [Perturb and probe and publish and resolve parameter and shake](perturb-and-probe-and-publish-and-resolve-parameter-and-shake.md): Open when looking up Perturb and probe and publish and resolve parameter and shake.
 - [Shake and track and vector result](shake-and-track-and-vector-result.md): Open when looking up Shake and track and vector result.
 - [Vector result and xy path](vector-result-and-xy-path.md): Open when looking up Vector result and xy path.
-
-- [Reference Language Selection](../../languages.md)

@@ -10,5 +10,3 @@
 - [Looks and adjustments](looks-and-adjustments.md): Open when looking up Looks and adjustments.
 - [Deliver page in photo album mode and render settings](deliver-page-in-photo-album-mode-and-render-settings.md): Open when looking up Deliver page in photo album mode and render settings.
 - [Photo editing example and original camera phone image](photo-editing-example-and-original-camera-phone-image.md): Open when looking up Photo editing example and original camera phone image.
-
-- [Reference Language Selection](../../languages.md)

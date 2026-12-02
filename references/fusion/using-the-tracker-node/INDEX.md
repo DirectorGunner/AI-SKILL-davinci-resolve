@@ -9,5 +9,3 @@
 - [Match moving text example and adding a layer to match move](match-moving-text-example-and-adding-a-layer-to-match-move.md): Open when looking up Match moving text example and adding a layer to match move.
 - [Positioning the tracker onscreen control](positioning-the-tracker-onscreen-control.md): Open when looking up Positioning the tracker onscreen control.
 - [Connecting motion track data to match move and offsetting the position of a match moved image](motion-track-match-move-and-position-offset.md): Open when looking up Connecting motion track data to match move and offsetting the position of a match moved image.
-
-- [Reference Language Selection](../../languages.md)

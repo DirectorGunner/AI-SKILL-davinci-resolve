@@ -7,5 +7,3 @@
 - [Displaying channels in the viewer](displaying-channels-in-the-viewer.md): Open when looking up Displaying channels in the viewer.
 - [Auxiliary channels explained and z depth](auxiliary-channels-explained-and-z-depth.md): Open when looking up Auxiliary channels explained and z depth.
 - [Combined x and y disparity channels and cryptomatte in Fusion](combined-x-and-y-disparity-channels-and-cryptomatte-in-fusion.md): Open when looking up Combined x and y disparity channels and cryptomatte in Fusion.
-
-- [Reference Language Selection](../../languages.md)

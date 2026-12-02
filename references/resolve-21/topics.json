@@ -6,6 +6,5 @@
   {"topic": "Color and keyframing", "file": "references/resolve-21/color-and-keyframing/INDEX.md", "summary": "Open when working with Color and keyframing controls, procedures, or conditions.", "keywords": []},
   {"topic": "Audio", "file": "references/resolve-21/audio/INDEX.md", "summary": "Open when working with Audio controls, procedures, or conditions.", "keywords": []},
   {"topic": "Compositing", "file": "references/resolve-21/compositing/INDEX.md", "summary": "Open when working with Compositing controls, procedures, or conditions.", "keywords": []},
-  {"topic": "General improvements", "file": "references/resolve-21/general-improvements/INDEX.md", "summary": "Open when working with General improvements controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "General improvements", "file": "references/resolve-21/general-improvements/INDEX.md", "summary": "Open when working with General improvements controls, procedures, or conditions.", "keywords": []}
 ]}

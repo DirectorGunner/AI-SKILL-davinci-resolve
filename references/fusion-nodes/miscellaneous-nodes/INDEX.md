@@ -15,5 +15,3 @@
 - [Time stretcher inputs](time-stretcher-inputs.md): Open when looking up Time stretcher inputs.
 - [Time stretcher and wireless link and common controls](time-stretcher-and-wireless-link-and-common-controls.md): Open when looking up Time stretcher and wireless link and common controls.
 - [Common controls common miscellaneous settings tab](common-controls-common-miscellaneous-settings-tab.md): Open when looking up Common controls common miscellaneous settings tab.
-
-- [Reference Language Selection](../../languages.md)

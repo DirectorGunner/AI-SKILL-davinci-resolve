@@ -11,6 +11,5 @@
   {"topic": "Multicam editing", "file": "references/edit/multicam-editing/INDEX.md", "summary": "Open when working with Multicam editing controls, procedures, or conditions.", "keywords": []},
   {"topic": "Take selectors compound clips and nested timelines", "file": "references/edit/take-selectors-compound-clips-and-nested-timelines/INDEX.md", "summary": "Open when working with Take selectors compound clips and nested timelines controls, procedures, or conditions.", "keywords": []},
   {"topic": "Trimming", "file": "references/edit/trimming/INDEX.md", "summary": "Open when working with Trimming controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Working with audio in the edit page", "file": "references/edit/working-with-audio-in-the-edit-page/INDEX.md", "summary": "Open when working with Working with audio in the edit page controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "Working with audio in the edit page", "file": "references/edit/working-with-audio-in-the-edit-page/INDEX.md", "summary": "Open when working with Working with audio in the edit page controls, procedures, or conditions.", "keywords": []}
 ]}

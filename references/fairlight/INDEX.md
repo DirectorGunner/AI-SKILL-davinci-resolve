@@ -16,5 +16,3 @@
 - [Immersive audio workflows](immersive-audio-workflows/INDEX.md): Open when working with Immersive audio workflows controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

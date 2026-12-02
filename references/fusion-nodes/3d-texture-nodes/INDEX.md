@@ -8,5 +8,3 @@
 - [Sphere map and texture 2D](sphere-map-and-texture-2d.md): Open when looking up Sphere map and texture 2D.
 - [Texture 2D and texture transform and common controls](texture-2d-and-texture-transform-and-common-controls.md): Open when looking up Texture 2D and texture transform and common controls.
 - [Common controls settings tab](common-controls-settings-tab.md): Open when looking up Common controls settings tab.
-
-- [Reference Language Selection](../../languages.md)

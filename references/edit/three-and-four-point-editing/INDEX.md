@@ -8,5 +8,3 @@
 - [Replace edits and replace edits to edit clips into empty tracks](replace-edits-and-empty-tracks.md): Open when looking up Replace edits and replace edits to edit clips into empty tracks.
 - [Append to end and insert selected clips to timeline using timecode](append-and-timecode-insert-edits.md): Open when looking up Append to end and insert selected clips to timeline using timecode.
 - [Example assembling clips into the timeline from the media pool](media-pool-to-timeline-assembly-example.md): Open when looking up Example assembling clips into the timeline from the media pool.
-
-- [Reference Language Selection](../../languages.md)

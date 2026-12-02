@@ -29,10 +29,6 @@ metadata:
 - [Menu reference](references/menus/INDEX.md): Open when finding a documented menu command.
 - [Resolve 21 new features](references/resolve-21/INDEX.md): Open when checking features from the separate Resolve 21 guide, including the Photo page.
 
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
-
 # Context For Open Source
 
 Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion) when dealing with defects or issues that may come up from interpreting this skill's references.

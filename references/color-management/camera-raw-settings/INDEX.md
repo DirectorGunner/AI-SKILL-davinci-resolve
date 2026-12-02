@@ -10,5 +10,3 @@
 - [Red master red settings](red-master-red-settings.md): Open when looking up Red master red settings.
 - [Red and sony raw](red-and-sony-raw.md): Open when looking up Red and sony raw.
 - [Sony raw use camera metadata](sony-raw-use-camera-metadata.md): Open when looking up Sony raw use camera metadata.
-
-- [Reference Language Selection](../../languages.md)

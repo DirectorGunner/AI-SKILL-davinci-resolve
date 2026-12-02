@@ -15,5 +15,3 @@
 - [Control point interpolation and control point interpolation controls](control-point-interpolation.md): Open when looking up Control point interpolation and control point interpolation controls.
 - [Bins in Fusion studio and bins window](bins-in-fusion-studio-and-bins-window.md): Open when looking up Bins in Fusion studio and bins window.
 - [Fusion keyboard remapping and Fusion studio keyboard remapping](fusion-and-fusion-studio-keyboard-remapping.md): Open when looking up Fusion keyboard remapping and Fusion studio keyboard remapping.
-
-- [Reference Language Selection](../../languages.md)

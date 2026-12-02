@@ -14,5 +14,3 @@
 - [Pturbulence and pvortex and common controls](pturbulence-and-pvortex-and-common-controls.md): Open when looking up Pturbulence and pvortex and common controls.
 - [Common controls region tab](common-controls-region-tab.md): Open when looking up Common controls region tab.
 - [Common controls style options](common-controls-style-options.md): Open when looking up Common controls style options.
-
-- [Reference Language Selection](../../languages.md)

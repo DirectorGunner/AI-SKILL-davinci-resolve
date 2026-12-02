@@ -6,5 +6,3 @@
 - [Image sizing and resolution independence](image-sizing-and-resolution-independence/INDEX.md): Open when working with Image sizing and resolution independence controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

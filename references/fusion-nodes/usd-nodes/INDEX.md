@@ -13,5 +13,3 @@
 - [Uvolume and ucylinder light and udisk light and udistant light and udome light](usd-volume-and-light-nodes.md): Open when looking up Uvolume and ucylinder light and udisk light and udistant light and udome light.
 - [Udome light and urectangle light and usphere light and unormalmap and ushader](usd-lights-normalmap-and-shader-nodes.md): Open when looking up Udome light and urectangle light and usphere light and unormalmap and ushader.
 - [Ushader and utexture and utexturetransform and common controls](usd-shader-texture-transform-and-common-controls.md): Open when looking up Ushader and utexture and utexturetransform and common controls.
-
-- [Reference Language Selection](../../languages.md)

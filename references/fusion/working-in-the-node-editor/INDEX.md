@@ -13,5 +13,3 @@
 - [Switching thumbnails between images and icons](switching-thumbnails-between-images-and-icons.md): Open when looking up Switching thumbnails between images and icons.
 - [Cut copy and paste in the node editor sometimes nodes only show icons](node-cut-copy-paste-and-icon-only-display.md): Open when looking up Cut copy and paste in the node editor sometimes nodes only show icons.
 - [Cut copy and paste in the node editor node modes including disable and lock](node-cut-copy-paste-disable-and-lock.md): Open when looking up Cut copy and paste in the node editor node modes including disable and lock.
-
-- [Reference Language Selection](../../languages.md)

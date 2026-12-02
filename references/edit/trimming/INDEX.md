@@ -7,5 +7,3 @@
 - [Resizing and rolling multiple edit points and rippling multiple edit points](multiedit-resize-roll-and-ripple.md): Open when looking up Resizing and rolling multiple edit points and rippling multiple edit points.
 - [Dynamic trimming or jkl trimming overview](dynamic-trimming-or-jkl-trimming-overview.md): Open when looking up Dynamic trimming or jkl trimming overview.
 - [Trim operations that are targeted using the playhead and trim start and trim end](playhead-targeted-start-and-end-trims.md): Open when looking up Trim operations that are targeted using the playhead and trim start and trim end.
-
-- [Reference Language Selection](../../languages.md)

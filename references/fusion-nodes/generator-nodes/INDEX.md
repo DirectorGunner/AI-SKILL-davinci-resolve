@@ -12,5 +12,3 @@
 - [Text follower timing tab](text-follower-timing-tab.md): Open when looking up Text follower timing tab.
 - [Common controls background node image tab](common-controls-background-node-image-tab.md): Open when looking up Common controls background node image tab.
 - [Common controls motion blur](common-controls-motion-blur.md): Open when looking up Common controls motion blur.
-
-- [Reference Language Selection](../../languages.md)

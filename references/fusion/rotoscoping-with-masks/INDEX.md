@@ -6,5 +6,3 @@
 - [Moving polyline points and smoothing a polyline segment](moving-polyline-points-and-smoothing-a-polyline-segment.md): Open when looking up Moving polyline points and smoothing a polyline segment.
 - [Point editor dialog with offset values and reduce points](point-editor-dialog-with-offset-values-and-reduce-points.md): Open when looking up Point editor dialog with offset values and reduce points.
 - [Adding additional points to the shape and locking unlocking point pairs](shape-point-addition-and-pair-locks.md): Open when looking up Adding additional points to the shape and locking unlocking point pairs.
-
-- [Reference Language Selection](../../languages.md)

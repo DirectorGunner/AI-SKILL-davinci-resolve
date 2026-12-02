@@ -10,5 +10,3 @@
 - [Video collage layout](video-collage-layout.md): Open when looking up Video collage layout.
 - [Video collage tile styling](video-collage-tile-styling.md): Open when looking up Video collage tile styling.
 - [Video collage easing blur](video-collage-easing-blur.md): Open when looking up Video collage easing blur.
-
-- [Reference Language Selection](../../languages.md)

@@ -14,5 +14,3 @@
 - [Fader controls and a fader in the Fairlight mixer](fader-controls-and-a-fader-in-the-fairlight-mixer.md): Open when looking up Fader controls and a fader in the Fairlight mixer.
 - [Target loudness level and bouncing audio](target-loudness-level-and-bouncing-audio.md): Open when looking up Target loudness level and bouncing audio.
 - [Third party control panel support for mixing overview](third-party-control-panel-support-for-mixing-overview.md): Open when looking up Third party control panel support for mixing overview.
-
-- [Reference Language Selection](../../languages.md)

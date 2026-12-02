@@ -5,5 +5,3 @@
 - [Opacity and video fader handles](opacity-and-video-fader-handles.md): Open when looking up Opacity and video fader handles.
 - [Dynamic zoom](dynamic-zoom.md): Open when looking up Dynamic zoom.
 - [Stabilization and lens correction](stabilization-and-lens-correction.md): Open when looking up Stabilization and lens correction.
-
-- [Reference Language Selection](../../languages.md)

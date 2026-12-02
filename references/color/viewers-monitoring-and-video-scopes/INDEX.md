@@ -10,5 +10,3 @@
 - [Display qualifier focus in video scope graphs and explanation of each video scope](video-scope-types-and-qualifier-focus.md): Open when looking up Display qualifier focus in video scope graphs and explanation of each video scope.
 - [Parade scope display options and options in the parade scope](parade-scope-display-options-and-options-in-the-parade-scope.md): Open when looking up Parade scope display options and options in the parade scope.
 - [Options in the vectorscope and options in the histogram scope](options-in-the-vectorscope-and-options-in-the-histogram-scope.md): Open when looking up Options in the vectorscope and options in the histogram scope.
-
-- [Reference Language Selection](../../languages.md)

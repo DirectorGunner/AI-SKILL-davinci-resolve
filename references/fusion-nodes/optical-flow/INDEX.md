@@ -5,5 +5,3 @@
 - [Tween and vector denoise and vector transform](tween-and-vector-denoise-and-vector-transform.md): Open when looking up Tween and vector denoise and vector transform.
 - [Vector transform controls](vector-transform-controls.md): Open when looking up Vector transform controls.
 - [Vector transform and vector warp and common controls](vector-transform-and-vector-warp-and-common-controls.md): Open when looking up Vector transform and vector warp and common controls.
-
-- [Reference Language Selection](../../languages.md)

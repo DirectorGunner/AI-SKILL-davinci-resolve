@@ -15,5 +15,3 @@
 - [Stereo fixer and stereo width and surround analyzer](stereo-fixer-and-stereo-width-and-surround-analyzer.md): Open when looking up Stereo fixer and stereo width and surround analyzer.
 - [Vocal channel](vocal-channel.md): Open when looking up Vocal channel.
 - [Vocal channel controls](vocal-channel-controls.md): Open when looking up Vocal channel controls.
-
-- [Reference Language Selection](../../languages.md)

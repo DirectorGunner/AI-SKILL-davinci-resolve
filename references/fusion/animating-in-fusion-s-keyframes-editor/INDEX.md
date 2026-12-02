@@ -6,5 +6,3 @@
 - [Markers and a marker being moved in the keyframed editor](markers-and-a-marker-being-moved-in-the-keyframed-editor.md): Open when looking up Markers and a marker being moved in the keyframed editor.
 - [Spreadsheet editor](spreadsheet-editor.md): Open when looking up Spreadsheet editor.
 - [Selecting a node to edit and inserting keyframes](selecting-a-node-to-edit-and-inserting-keyframes.md): Open when looking up Selecting a node to edit and inserting keyframes.
-
-- [Reference Language Selection](../../languages.md)

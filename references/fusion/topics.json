@@ -22,6 +22,5 @@
   {"topic": "3D compositing basics", "file": "references/fusion/3d-compositing-basics/INDEX.md", "summary": "Open when working with 3D compositing basics controls, procedures, or conditions.", "keywords": []},
   {"topic": "3D camera tracking", "file": "references/fusion/3d-camera-tracking/INDEX.md", "summary": "Open when working with 3D camera tracking controls, procedures, or conditions.", "keywords": []},
   {"topic": "Particle systems", "file": "references/fusion/particle-systems/INDEX.md", "summary": "Open when working with Particle systems controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Optical flow and stereoscopic nodes", "file": "references/fusion/optical-flow-and-stereoscopic-nodes/INDEX.md", "summary": "Open when working with Optical flow and stereoscopic nodes controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "Optical flow and stereoscopic nodes", "file": "references/fusion/optical-flow-and-stereoscopic-nodes/INDEX.md", "summary": "Open when working with Optical flow and stereoscopic nodes controls, procedures, or conditions.", "keywords": []}
 ]}

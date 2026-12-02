@@ -8,5 +8,3 @@
 - [Auto align and color match buttons and options for auto processing](stereo-auto-alignment-and-color-match.md): Open when looking up Auto align and color match buttons and options for auto processing.
 - [Floating window controls and animating floating windows](floating-window-controls-and-animating-floating-windows.md): Open when looking up Floating window controls and animating floating windows.
 - [Apple spatial video macos only using apple spatial video in DaVinci resolve](macos-apple-spatial-video.md): Open when looking up Apple spatial video macos only using apple spatial video in DaVinci resolve.
-
-- [Reference Language Selection](../../languages.md)

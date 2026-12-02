@@ -8,5 +8,3 @@
 - [Reliefmap and dcolorcorrector](reliefmap-and-dcolorcorrector.md): Open when looking up Reliefmap and dcolorcorrector.
 - [Dcolorcorrector correction tab histogram menu](dcolorcorrector-correction-tab-histogram-menu.md): Open when looking up Dcolorcorrector correction tab histogram menu.
 - [Dcolorcorrector and speedwarp](dcolorcorrector-and-speedwarp.md): Open when looking up Dcolorcorrector and speedwarp.
-
-- [Reference Language Selection](../../languages.md)

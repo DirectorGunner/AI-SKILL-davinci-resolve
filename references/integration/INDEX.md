@@ -4,5 +4,3 @@
 - [Workflow integration DCTL and transport](workflow-integration-dctl-and-transport/INDEX.md): Open when working with Workflow integration DCTL and transport controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

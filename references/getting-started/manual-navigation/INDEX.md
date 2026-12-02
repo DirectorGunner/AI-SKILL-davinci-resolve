@@ -21,5 +21,3 @@ Choose `DaVinci Resolve > Check For Updates` to check for new versions and downl
 ### Read the Color page controls shown in the navigation example
 
 The navigation guide illustrates its links using Color page chapter pages. For the actual controls, read the [Color page interface and layout](../../color/using-the-color-page/color-page-interface-and-default-layout-of-the-color-page.md). For primary and secondary monitor contents, resizing, the single ultra-wide monitor option and `Workspace > Dual Screen > On`, read the [Color page dual-monitor layout](../../color/using-the-color-page/curves-palette-and-colorslice-palette.md#dual-monitor-layout).
-
-- [Reference Language Selection](../../languages.md)

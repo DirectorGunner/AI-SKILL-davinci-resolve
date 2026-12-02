@@ -5,5 +5,3 @@
 - [Getting started with a Fusion generator template and creating a Fusion generator template](fusion-generator-template-creation.md): Open when looking up Getting started with a Fusion generator template and creating a Fusion generator template.
 - [Creating a Fusion effect template](creating-a-fusion-effect-template.md): Open when looking up Creating a Fusion effect template.
 - [Creating a Fusion effect template changing durations of a template](fusion-effect-template-duration.md): Open when looking up Creating a Fusion effect template changing durations of a template.
-
-- [Reference Language Selection](../../languages.md)

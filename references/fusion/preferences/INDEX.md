@@ -14,5 +14,3 @@
 - [Vr headsets 3D](vr-headsets-3d.md): Open when looking up Vr headsets 3D.
 - [Light and sort method](light-and-sort-method.md): Open when looking up Light and sort method.
 - [Library and application](library-and-application.md): Open when looking up Library and application.
-
-- [Reference Language Selection](../../languages.md)

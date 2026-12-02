@@ -9,5 +9,3 @@
 - [Deleting clips from the timeline and gaps in the timeline](deleting-clips-from-the-timeline-and-gaps-in-the-timeline.md): Open when looking up Deleting clips from the timeline and gaps in the timeline.
 - [Audio video linking and controlling linked selection](audio-video-linking-and-controlling-linked-selection.md): Open when looking up Audio video linking and controlling linked selection.
 - [Linking multiple clips in the timeline and commands for slipping audio video sync](linked-clips-and-audio-video-sync-slip.md): Open when looking up Linking multiple clips in the timeline and commands for slipping audio video sync.
-
-- [Reference Language Selection](../../languages.md)

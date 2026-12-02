@@ -14,5 +14,3 @@
 - [Fuse luts and viewer luts](fuse-luts-and-viewer-luts.md): Open when looking up Fuse luts and viewer luts.
 - [Viewer settings and LUT curves](viewer-settings-and-lut-curves.md): Open when looking up Viewer settings and LUT curves.
 - [Additional viewer options and status bar information](additional-viewer-options-and-status-bar-information.md): Open when looking up Additional viewer options and status bar information.
-
-- [Reference Language Selection](../../languages.md)

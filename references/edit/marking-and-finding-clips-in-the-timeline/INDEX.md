@@ -7,5 +7,3 @@
 - [Hiding markers by color and deleting markers by color](hiding-markers-by-color-and-deleting-markers-by-color.md): Open when looking up Hiding markers by color and deleting markers by color.
 - [Color coded timeline tracks and finding clips media markers gaps and timelines](timeline-track-colors-and-search.md): Open when looking up Color coded timeline tracks and finding clips media markers gaps and timelines.
 - [Finding media and tracking clip usage](finding-media-and-tracking-clip-usage.md): Open when looking up Finding media and tracking clip usage.
-
-- [Reference Language Selection](../../languages.md)

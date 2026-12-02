@@ -5,5 +5,3 @@
 - [Resolvefx keyframe tracks and sizing keyframing tracks](resolvefx-keyframe-tracks-and-sizing-keyframing-tracks.md): Open when looking up Resolvefx keyframe tracks and sizing keyframing tracks.
 - [Deleting keyframes and copying keyframes](deleting-keyframes-and-copying-keyframes.md): Open when looking up Deleting keyframes and copying keyframes.
 - [Keyframes and saved stills and adding edl marks](keyframes-and-saved-stills-and-adding-edl-marks.md): Open when looking up Keyframes and saved stills and adding edl marks.
-
-- [Reference Language Selection](../../languages.md)

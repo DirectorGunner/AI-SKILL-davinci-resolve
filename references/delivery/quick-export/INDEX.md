@@ -38,5 +38,3 @@ To switch the Quick Export Options over to List View:
 ### Assign Icons to User Presets
 
 Whenever you build a new Custom Preset on the Deliver page, beyond supplying a name you can now pick an icon from the list to represent it across the Render Settings and Quick Export dialog.
-
-- [Reference Language Selection](../../languages.md)

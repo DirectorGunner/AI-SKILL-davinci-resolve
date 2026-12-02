@@ -26,5 +26,3 @@
 - [Optical flow and stereoscopic nodes](optical-flow-and-stereoscopic-nodes/INDEX.md): Open when working with Optical flow and stereoscopic nodes controls, procedures, or conditions.
 
 [Area topic catalog](topics.json).
-
-- [Reference Language Selection](../languages.md)

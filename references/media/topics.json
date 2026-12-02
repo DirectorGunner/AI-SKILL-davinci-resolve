@@ -9,6 +9,5 @@
   {"topic": "Using scene detection", "file": "references/media/using-scene-detection/INDEX.md", "summary": "Open when working with Using scene detection controls, procedures, or conditions.", "keywords": []},
   {"topic": "Ingesting from tape", "file": "references/media/ingesting-from-tape/INDEX.md", "summary": "Open when working with Ingesting from tape controls, procedures, or conditions.", "keywords": []},
   {"topic": "Capturing from the cintel film scanner", "file": "references/media/capturing-from-the-cintel-film-scanner/INDEX.md", "summary": "Open when working with Capturing from the cintel film scanner controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Media management", "file": "references/media/media-management/INDEX.md", "summary": "Open when working with Media management controls, procedures, or conditions.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translations"]}
+  {"topic": "Media management", "file": "references/media/media-management/INDEX.md", "summary": "Open when working with Media management controls, procedures, or conditions.", "keywords": []}
 ]}

@@ -8,5 +8,3 @@
 - [Render several frames at once and simultaneous branching](render-several-frames-at-once-and-simultaneous-branching.md): Open when looking up Render several frames at once and simultaneous branching.
 - [Checking the render log](checking-the-render-log.md): Open when looking up Checking the render log.
 - [Check the composition](check-the-composition.md): Open when looking up Check the composition.
-
-- [Reference Language Selection](../../languages.md)

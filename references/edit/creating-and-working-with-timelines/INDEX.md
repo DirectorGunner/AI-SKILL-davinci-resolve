@@ -5,5 +5,3 @@
 - [Naming timeline tracks and the tracks index](naming-timeline-tracks-and-the-tracks-index.md): Open when looking up Naming timeline tracks and the tracks index.
 - [Scrolling through the timeline and scroll wheel controls on timeline](timeline-scrolling-and-wheel-controls.md): Open when looking up Scrolling through the timeline and scroll wheel controls on timeline.
 - [Duplicate frame detection and comparing timelines](duplicate-frame-detection-and-comparing-timelines.md): Open when looking up Duplicate frame detection and comparing timelines.
-
-- [Reference Language Selection](../../languages.md)

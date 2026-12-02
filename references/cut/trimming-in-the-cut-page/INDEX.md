@@ -6,5 +6,3 @@
 - [Resize clips while rippling the timeline and rolling an edit](resize-clips-while-rippling-the-timeline-and-rolling-an-edit.md): Open when looking up Resize clips while rippling the timeline and rolling an edit.
 - [Trimming edits in the viewer](trimming-edits-in-the-viewer.md): Open when looking up Trimming edits in the viewer.
 - [Dynamic trimming using jkl controls and trim with safe edit](dynamic-trimming-using-jkl-controls-and-trim-with-safe-edit.md): Open when looking up Dynamic trimming using jkl controls and trim with safe edit.
-
-- [Reference Language Selection](../../languages.md)

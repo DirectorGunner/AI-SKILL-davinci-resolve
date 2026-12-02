@@ -7,5 +7,3 @@
 - [Setting up a composition and reading clips into Fusion studio](setting-up-a-composition-and-reading-clips-into-fusion-studio.md): Open when looking up Setting up a composition and reading clips into Fusion studio.
 - [Photoshop psd and quicktime](photoshop-psd-and-quicktime.md): Open when looking up Photoshop psd and quicktime.
 - [Loading audio wav files in Fusion studio overview](loading-audio-wav-files-in-fusion-studio-overview.md): Open when looking up Loading audio wav files in Fusion studio overview.
-
-- [Reference Language Selection](../../languages.md)
